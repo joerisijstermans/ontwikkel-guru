@@ -149,7 +149,6 @@ og1-home button { cursor: pointer; font-family: inherit; border: none; backgroun
 }
 .og1h-avatar-wrap.playing .og1h-avatar-content { display: none; }
 .og1h-avatar-wrap.playing .og1h-avatar-play { opacity: 0; background: transparent; }
-.og1h-avatar-wrap.playing:hover .og1h-avatar-play { opacity: 1; background: rgba(13,22,48,0.4); }
 .og1h-hero-inline-video {
   position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center top; display: none; z-index: 2;
 }
@@ -770,9 +769,22 @@ og1-home button { cursor: pointer; font-family: inherit; border: none; backgroun
         heroVideo.src = AVATAR_VIDEO.url;
         if (AVATAR_VIDEO.poster) heroVideo.poster = AVATAR_VIDEO.poster;
 
+        const playOverlay = this.querySelector('#og1h-hero-play-overlay');
+
+        const hideOverlay = () => {
+          if (playOverlay) { playOverlay.style.opacity = '0'; playOverlay.style.background = 'transparent'; }
+        };
+        const showOverlay = () => {
+          if (playOverlay) { playOverlay.style.opacity = '1'; playOverlay.style.background = 'rgba(13,22,48,0.4)'; }
+        };
+        const resetOverlay = () => {
+          if (playOverlay) { playOverlay.style.opacity = ''; playOverlay.style.background = ''; }
+        };
+
         heroWrap.addEventListener('click', () => {
           if (!heroWrap.classList.contains('playing')) {
             heroWrap.classList.add('playing');
+            hideOverlay();
             heroVideo.play();
           } else if (heroVideo.paused) {
             heroVideo.play();
@@ -781,11 +793,19 @@ og1-home button { cursor: pointer; font-family: inherit; border: none; backgroun
           }
         });
 
+        heroWrap.addEventListener('mouseenter', () => {
+          if (heroWrap.classList.contains('playing')) showOverlay();
+        });
+        heroWrap.addEventListener('mouseleave', () => {
+          if (heroWrap.classList.contains('playing')) hideOverlay();
+        });
+
         heroVideo.addEventListener('play',  () => { if(iconPlay) iconPlay.style.display='none';  if(iconPause) iconPause.style.display='block'; });
         heroVideo.addEventListener('pause', () => { if(iconPlay) iconPlay.style.display='block'; if(iconPause) iconPause.style.display='none'; });
         heroVideo.addEventListener('ended', () => {
           heroWrap.classList.remove('playing');
           heroVideo.currentTime = 0;
+          resetOverlay();
           if(iconPlay) iconPlay.style.display='block';
           if(iconPause) iconPause.style.display='none';
         });
