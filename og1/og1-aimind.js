@@ -624,7 +624,7 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
                   <div class="og1m-partner-co-dot" style="background:#4ade80"></div>
                   Mind Your Step
                 </div>
-                <div class="og1m-partner-name">Denise</div>
+                <div class="og1m-partner-name">Denise Meuleman</div>
                 <div class="og1m-partner-role">Mens, adoptie &amp; organisatie</div>
                 <p class="og1m-partner-desc">
                   Denise begeleidt teams bij veranderprocessen. Ze onderzoekt via een teamscan wat medewerkers nodig hebben om AI écht te omarmen.
