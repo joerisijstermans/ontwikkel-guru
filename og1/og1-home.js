@@ -625,10 +625,10 @@ og1-home button { cursor: pointer; font-family: inherit; border: none; backgroun
                   Nieuw · Pilot 2027
                 </div>
                 <div class="og1h-aimind-brand">AI.mind</div>
-                <div class="og1h-aimind-collab">Ontwikkel Guru × Mind Your Step</div>
+                <div class="og1h-aimind-collab">Mind Your Step × Ontwikkel Guru</div>
                 <p class="og1h-aimind-desc">
                   Eén MKB-team verbetert één terugkerend werkproces met AI of automatisering.
-                  Van scan en nulmeting tot meetbaar resultaat — samen met een veranderexpert aan boord.
+                  Van scan en nulmeting tot meetbaar resultaat, samen met een veranderexpert aan boord.
                 </p>
                 <div class="og1h-aimind-meta">
                   <div>

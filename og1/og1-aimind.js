@@ -333,9 +333,9 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
             <div class="og1m-hero-inner">
 
               <div class="og1m-partner-badge og1m-r">
-                <span class="og1m-partner-name">Ontwikkel Guru</span>
-                <span class="og1m-partner-sep">×</span>
                 <span class="og1m-partner-name">Mind Your Step</span>
+                <span class="og1m-partner-sep">×</span>
+                <span class="og1m-partner-name">Ontwikkel Guru</span>
               </div>
 
               <div class="og1m-brand og1m-r og1m-r-d1">
@@ -561,11 +561,11 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
                 <h3>Hoe is de prijs opgebouwd?</h3>
                 <p>Alle drie fasen zitten in de pilotprijs. Bouwen en implementeren wordt apart begroot — zodat je weet wat je betaalt en waarvoor.</p>
                 <div class="og1m-prijs-row">
-                  <span class="og1m-prijs-row-label">Fase 1 — Scan, nulmeting en advies</span>
+                  <span class="og1m-prijs-row-label">Fase 1: Scan, nulmeting en advies</span>
                   <span class="og1m-prijs-row-price">€ 3.000</span>
                 </div>
                 <div class="og1m-prijs-row">
-                  <span class="og1m-prijs-row-label">Fase 2 &amp; 3 — Adoptie en evaluatie</span>
+                  <span class="og1m-prijs-row-label">Fase 2 &amp; 3: Adoptie en evaluatie</span>
                   <span class="og1m-prijs-row-price">€ 2.800</span>
                 </div>
                 <div class="og1m-prijs-row">
@@ -592,34 +592,11 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
             <div class="og1m-partners-header">
               <span class="og1-eyebrow" style="color:var(--sand)">De samenwerking</span>
               <h2 class="og1-display-md og1m-r">Twee experts, één traject</h2>
-              <p class="og1m-r og1m-r-d1">Joeri brengt de technologie, Denise de mens. Samen bewaken ze de samenhang van het traject.</p>
+              <p class="og1m-r og1m-r-d1">Denise brengt de mens, Joeri de technologie. Samen bewaken ze de samenhang van het traject.</p>
             </div>
             <div class="og1m-partners-grid">
 
               <div class="og1m-partner-card og1m-r">
-                <div class="og1m-partner-co">
-                  <div class="og1m-partner-co-dot" style="background:var(--indigo)"></div>
-                  Ontwikkel Guru
-                </div>
-                <div class="og1m-partner-name">Joeri Sijstermans</div>
-                <div class="og1m-partner-role">AI-implementatie &amp; techniek</div>
-                <p class="og1m-partner-desc">
-                  Joeri helpt Nederlandse mkb-bedrijven AI concreet in te zetten. Van workshops en strategie tot automatisering en AI-video.
-                  In AI.mind heeft hij de technische regie: interviews, procesanalyse, bouw en implementatie.
-                </p>
-                <div class="og1m-partner-tags">
-                  <span class="og1m-partner-tag">AI-implementatie</span>
-                  <span class="og1m-partner-tag">Automatisering</span>
-                  <span class="og1m-partner-tag">Procesanalyse</span>
-                  <span class="og1m-partner-tag">AI-strategie</span>
-                </div>
-                <a href="https://www.ontwikkel.guru" class="og1m-partner-link" target="_blank" rel="noopener">
-                  ontwikkel.guru
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-                </a>
-              </div>
-
-              <div class="og1m-partner-card og1m-r og1m-r-d1">
                 <div class="og1m-partner-co">
                   <div class="og1m-partner-co-dot" style="background:#4ade80"></div>
                   Mind Your Step
@@ -638,6 +615,29 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
                 </div>
                 <a href="https://www.your-step.nl" class="og1m-partner-link" target="_blank" rel="noopener">
                   your-step.nl
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+              </div>
+
+              <div class="og1m-partner-card og1m-r og1m-r-d1">
+                <div class="og1m-partner-co">
+                  <div class="og1m-partner-co-dot" style="background:var(--indigo)"></div>
+                  Ontwikkel Guru
+                </div>
+                <div class="og1m-partner-name">Joeri Sijstermans</div>
+                <div class="og1m-partner-role">AI-implementatie &amp; techniek</div>
+                <p class="og1m-partner-desc">
+                  Joeri helpt Nederlandse mkb-bedrijven AI concreet in te zetten. Van workshops en strategie tot automatisering en AI-video.
+                  In AI.mind heeft hij de technische regie: interviews, procesanalyse, bouw en implementatie.
+                </p>
+                <div class="og1m-partner-tags">
+                  <span class="og1m-partner-tag">AI-implementatie</span>
+                  <span class="og1m-partner-tag">Automatisering</span>
+                  <span class="og1m-partner-tag">Procesanalyse</span>
+                  <span class="og1m-partner-tag">AI-strategie</span>
+                </div>
+                <a href="https://www.ontwikkel.guru" class="og1m-partner-link" target="_blank" rel="noopener">
+                  ontwikkel.guru
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
                 </a>
               </div>
