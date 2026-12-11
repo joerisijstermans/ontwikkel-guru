@@ -261,6 +261,23 @@ og1-home button { cursor: pointer; font-family: inherit; border: none; backgroun
 .og1h-dienst-link svg { width: 16px; height: 16px; transition: transform var(--transition); }
 .og1h-dienst-card:hover .og1h-dienst-link svg { transform: translateX(4px); }
 
+/* ════════════ AI.MIND SPOTLIGHT ════════════ */
+.og1h-aimind { background: linear-gradient(135deg, #0d1630 0%, #182145 60%, #130f3a 100%); border-top: 1px solid rgba(92,79,246,0.18); border-bottom: 1px solid rgba(92,79,246,0.18); padding: 64px 0; position: relative; overflow: hidden; }
+.og1h-aimind-orb-a { position: absolute; width: 450px; height: 450px; border-radius: 50%; background: var(--indigo); filter: blur(90px); opacity: 0.13; top: -120px; right: -60px; pointer-events: none; }
+.og1h-aimind-orb-b { position: absolute; width: 300px; height: 300px; border-radius: 50%; background: #1a4a2e; filter: blur(70px); opacity: 0.12; bottom: -60px; left: -40px; pointer-events: none; }
+.og1h-aimind-inner { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr auto; gap: 3rem; align-items: center; }
+.og1h-aimind-label { display: inline-flex; align-items: center; gap: 8px; background: rgba(92,79,246,0.18); border: 1px solid rgba(92,79,246,0.38); padding: 5px 14px; border-radius: 100px; color: var(--indigo-light); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1.25rem; }
+.og1h-aimind-label-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--indigo-light); animation: og1h-blink 2s ease-in-out infinite; flex-shrink: 0; }
+.og1h-aimind-brand { font-size: 2.75rem; font-weight: 900; color: var(--white); letter-spacing: -0.04em; line-height: 1; margin-bottom: 0.6rem; }
+.og1h-aimind-collab { font-size: 0.72rem; font-weight: 600; color: rgba(255,255,255,0.35); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1rem; }
+.og1h-aimind-desc { color: rgba(255,255,255,0.6); font-size: 1rem; line-height: 1.65; max-width: 540px; margin-bottom: 1.5rem; }
+.og1h-aimind-meta { display: flex; gap: 2rem; flex-wrap: wrap; }
+.og1h-aimind-meta-num { font-size: 1.25rem; font-weight: 800; color: var(--white); letter-spacing: -0.02em; display: block; }
+.og1h-aimind-meta-num span { color: var(--indigo-light); }
+.og1h-aimind-meta-lbl { font-size: 0.72rem; color: rgba(255,255,255,0.35); display: block; margin-top: 2px; }
+.og1h-aimind-cta { display: flex; flex-direction: column; gap: 12px; align-items: center; flex-shrink: 0; }
+.og1h-aimind-spots { color: rgba(255,255,255,0.35); font-size: 0.78rem; text-align: center; }
+
 /* ════════════ PORTFOLIO ════════════ */
 .og1h-portfolio { background: var(--warm-white); }
 .og1h-portfolio-head { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; margin-bottom: 3rem; }
@@ -353,6 +370,9 @@ og1-home button { cursor: pointer; font-family: inherit; border: none; backgroun
   .og1h-aanpak-grid  { grid-template-columns: 1fr; }
   .og1h-aanpak-visual { display: none; }
   .og1h-portfolio-grid { grid-template-columns: repeat(2,1fr); }
+  .og1h-aimind-inner { grid-template-columns: 1fr; gap: 2rem; }
+  .og1h-aimind-cta { align-items: flex-start; }
+  .og1h-aimind-spots { text-align: left; }
 }
 @media (max-width: 768px) {
   :root { --section-pad: 64px; }
@@ -592,6 +612,49 @@ og1-home button { cursor: pointer; font-family: inherit; border: none; backgroun
             </div>
           </div>
         </section>
+
+        <!-- ══ AI.MIND SPOTLIGHT ══ -->
+        <div class="og1h-aimind">
+          <div class="og1h-aimind-orb-a"></div>
+          <div class="og1h-aimind-orb-b"></div>
+          <div class="og1-container">
+            <div class="og1h-aimind-inner">
+              <div>
+                <div class="og1h-aimind-label">
+                  <span class="og1h-aimind-label-dot"></span>
+                  Nieuw · Pilot 2027
+                </div>
+                <div class="og1h-aimind-brand">AI.mind</div>
+                <div class="og1h-aimind-collab">Ontwikkel Guru × Mind Your Step</div>
+                <p class="og1h-aimind-desc">
+                  Eén MKB-team verbetert één terugkerend werkproces met AI of automatisering.
+                  Van scan en nulmeting tot meetbaar resultaat — samen met een veranderexpert aan boord.
+                </p>
+                <div class="og1h-aimind-meta">
+                  <div>
+                    <span class="og1h-aimind-meta-num">€&nbsp;6.300</span>
+                    <span class="og1h-aimind-meta-lbl">Pilotprijs excl. btw</span>
+                  </div>
+                  <div>
+                    <span class="og1h-aimind-meta-num">5 <span>plaatsen</span></span>
+                    <span class="og1h-aimind-meta-lbl">Exclusief voor de pilot</span>
+                  </div>
+                  <div>
+                    <span class="og1h-aimind-meta-num">1 jan <span>'27</span></span>
+                    <span class="og1h-aimind-meta-lbl">Aanmelden start</span>
+                  </div>
+                </div>
+              </div>
+              <div class="og1h-aimind-cta">
+                <a href="https://www.ontwikkel.guru/aimind" class="og1-btn og1-btn-primary">
+                  Meer over AI.mind
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <span class="og1h-aimind-spots">Nog 5 pilotplaatsen beschikbaar</span>
+              </div>
+            </div>
+          </div>
+        </div>
 
         <!-- ══ PORTFOLIO ══ -->
         <section class="og1-section og1h-portfolio">
