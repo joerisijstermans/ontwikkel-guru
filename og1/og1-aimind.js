@@ -263,13 +263,21 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
 .og1m-aanmelden-actions { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1.5rem; }
 .og1m-aanmelden-note { color: rgba(255,255,255,0.3); font-size: 0.82rem; }
 
-/* ════════════ GRATIS ORIENTATIE ════════════ */
-.og1m-orientatie { background: var(--sand-light); }
-.og1m-orientatie-inner { display: flex; align-items: center; justify-content: space-between; gap: 3rem; flex-wrap: wrap; }
-.og1m-orientatie-text h2 { color: var(--navy); margin-bottom: 0.75rem; }
-.og1m-orientatie-text p { color: var(--text-mid); font-size: 1rem; line-height: 1.65; max-width: 520px; }
-.og1m-orientatie-cta { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; flex-shrink: 0; }
-.og1m-orientatie-note { font-size: 0.82rem; color: var(--text-mid); }
+/* ════════════ PIJN ════════════ */
+.og1m-pijn { background: var(--warm-white); }
+.og1m-pijn-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; margin-bottom: 2.5rem; }
+.og1m-pijn-card { background: var(--white); border-radius: var(--radius-md); padding: 1.75rem 2rem; border: 1px solid rgba(0,0,0,0.06); }
+.og1m-pijn-icon { font-size: 1.75rem; margin-bottom: 0.75rem; }
+.og1m-pijn-card p { color: var(--text-mid); font-size: 0.95rem; line-height: 1.65; }
+.og1m-pijn-cta { text-align: center; font-size: 1.1rem; font-weight: 700; color: var(--navy); }
+
+/* ════════════ OPBRENGST ════════════ */
+.og1m-opbrengst { background: var(--navy-deep); }
+.og1m-opbrengst-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; }
+.og1m-opbrengst-card { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.09); border-radius: var(--radius-md); padding: 2rem; }
+.og1m-opbrengst-num { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; color: var(--sand); opacity: 0.7; margin-bottom: 0.75rem; display: block; }
+.og1m-opbrengst-card h3 { font-size: 1.1rem; font-weight: 700; color: var(--white); margin-bottom: 0.6rem; }
+.og1m-opbrengst-card p { color: rgba(255,255,255,0.6); font-size: 0.9rem; line-height: 1.65; }
 
 /* ════════════ REVEAL ════════════ */
 .og1m-r { opacity: 0; transform: translateY(24px); transition: opacity 0.6s ease, transform 0.6s ease; }
@@ -289,6 +297,8 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
   .og1m-hero-inner { padding-top: 40px; }
   .og1m-brand-name { font-size: clamp(4rem, 18vw, 7rem); }
   .og1m-voor-wie-grid { grid-template-columns: 1fr; }
+  .og1m-pijn-grid { grid-template-columns: 1fr; }
+  .og1m-opbrengst-grid { grid-template-columns: 1fr; }
   .og1m-fase { grid-template-columns: 72px 1fr; gap: 1rem; }
   .og1m-fase-num { width: 36px; height: 36px; font-size: 0.8rem; }
   .og1m-besluit { grid-template-columns: 72px 1fr; gap: 1rem; }
@@ -296,8 +306,6 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
   .og1m-hero-stats { gap: 1.5rem; }
   .og1m-open-info { flex-direction: column; gap: 1rem; padding: 1.25rem 2rem; }
   .og1m-open-info-sep { width: 60px; height: 1px; }
-  .og1m-orientatie-inner { flex-direction: column; }
-  .og1m-orientatie-cta { width: 100%; }
 }
 @media (max-width: 480px) {
   .og1-container { padding: 0 1rem; }
@@ -343,10 +351,10 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
                 <span class="og1m-brand-name">AI.mind</span>
               </div>
 
-              <p class="og1m-hero-tagline og1m-r og1m-r-d2">Van werkproces naar meetbaar resultaat</p>
+              <p class="og1m-hero-tagline og1m-r og1m-r-d2">AI die technisch werkt én door je team wordt omarmd</p>
               <p class="og1m-hero-lead og1m-r og1m-r-d2">
-                Eén MKB-team verbetert één terugkerend werkproces met AI of automatisering.
-                Na afloop weet je wat het oplevert en wat je team nodig heeft om door te gaan.
+                Veel AI-trajecten mislukken niet door de technologie, maar doordat teams het niet omarmen.
+                AI.mind combineert technische implementatie met veranderbegeleiding: één werkproces, gemeten van begin tot eind, zodat je weet wat het oplevert én dat het beklijft.
               </p>
 
               <div class="og1m-urgency og1m-r og1m-r-d3">
@@ -359,7 +367,7 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
 
               <div class="og1m-hero-actions og1m-r og1m-r-d3">
                 <a href="https://www.ontwikkel.guru/contact" class="og1-btn og1-btn-primary og1-btn-lg">
-                  Meld je aan voor de wachtlijst
+                  Plan een gratis kennismaking
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
                 <a href="#fasen" class="og1-btn og1-btn-outline og1-btn-lg">Hoe werkt het?</a>
@@ -381,6 +389,31 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
               </div>
 
             </div>
+          </div>
+        </section>
+
+        <!-- ══ PIJN ══ -->
+        <section class="og1-section og1m-pijn">
+          <div class="og1-container">
+            <div class="og1-section-header">
+              <span class="og1-eyebrow">Waarom nu</span>
+              <h2 class="og1-display-md og1m-r" style="color:var(--navy)">Herken je dit?</h2>
+            </div>
+            <div class="og1m-pijn-grid">
+              <div class="og1m-pijn-card og1m-r og1m-r-d1">
+                <div class="og1m-pijn-icon">🔁</div>
+                <p>Je hebt AI tools geprobeerd, maar het gebruik zakt steeds in. Er is geen structuur, geen eigenaarschap en geen zicht op wat het oplevert.</p>
+              </div>
+              <div class="og1m-pijn-card og1m-r og1m-r-d2">
+                <div class="og1m-pijn-icon">❓</div>
+                <p>Je weet niet welk werkproces het meeste oplevert. Er zijn meerdere kandidaten, maar je mist de scan om de juiste keuze te onderbouwen.</p>
+              </div>
+              <div class="og1m-pijn-card og1m-r og1m-r-d3">
+                <div class="og1m-pijn-icon">🤝</div>
+                <p>Je team staat sceptisch tegenover AI, of voelt zich er nog niet klaar voor. De techniek is er, maar de mensen zijn het struikelblok.</p>
+              </div>
+            </div>
+            <p class="og1m-pijn-cta og1m-r">AI.mind is ontworpen voor precies deze situatie.</p>
           </div>
         </section>
 
@@ -527,6 +560,34 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
           </div>
         </section>
 
+        <!-- ══ OPBRENGST ══ -->
+        <section class="og1-section og1m-opbrengst">
+          <div class="og1-container">
+            <div class="og1-section-header">
+              <span class="og1-eyebrow" style="color:var(--sand)">Wat levert het op</span>
+              <h2 class="og1-display-md og1m-r">Na afloop weet je het zeker</h2>
+              <p class="og1m-r og1m-r-d1">Geen buikgevoel, geen aannames. AI.mind sluit af met meetbare uitkomsten op drie vlakken.</p>
+            </div>
+            <div class="og1m-opbrengst-grid">
+              <div class="og1m-opbrengst-card og1m-r og1m-r-d1">
+                <span class="og1m-opbrengst-num">01</span>
+                <h3>Inzicht</h3>
+                <p>Je weet welk werkproces hoeveel tijd bespaart en wat de beperkingen zijn. Onderbouwd met data uit de nulmeting en effectmeting, niet met gevoel.</p>
+              </div>
+              <div class="og1m-opbrengst-card og1m-r og1m-r-d2">
+                <span class="og1m-opbrengst-num">02</span>
+                <h3>Adoptie</h3>
+                <p>Je team werkt er écht mee, ook na het traject. Niet omdat het moet, maar omdat ze begrijpen wat het hen persoonlijk oplevert.</p>
+              </div>
+              <div class="og1m-opbrengst-card og1m-r og1m-r-d3">
+                <span class="og1m-opbrengst-num">03</span>
+                <h3>Fundament</h3>
+                <p>Je ontvangt een eerlijk eindrapport met opbrengsten, beperkingen en vervolgadvies. De concrete basis voor je volgende AI-stap.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <!-- ══ PRIJS ══ -->
         <section class="og1-section og1m-prijs">
           <div class="og1-container">
@@ -658,10 +719,9 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
               <div class="og1m-aanmelden-badge og1m-r">
                 5 pilotplaatsen &nbsp;·&nbsp; Exclusief voor het MKB
               </div>
-              <h2 class="og1-display-md og1m-r og1m-r-d1">Interesse? Meld je alvast aan</h2>
+              <h2 class="og1-display-md og1m-r og1m-r-d1">Klaar om te beginnen?</h2>
               <p class="og1m-r og1m-r-d1">
-                Aanmelden is officieel mogelijk vanaf 1 januari 2027.
-                Stuur ons alvast een bericht — we nemen contact op zodra de inschrijving opent.
+                Plan alvast een gratis kennismaking met Denise en Joeri. We bespreken je situatie, het betrokken team en of AI.mind bij jullie past. Geen voorbereiding nodig, geen verplichtingen. Aanmelden start officieel op 1 januari 2027.
               </p>
               <div class="og1m-open-info og1m-r og1m-r-d2">
                 <div class="og1m-open-info-col">
@@ -681,35 +741,16 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
               </div>
               <div class="og1m-aanmelden-actions og1m-r og1m-r-d3">
                 <a href="https://www.ontwikkel.guru/contact" class="og1-btn og1-btn-primary og1-btn-lg">
-                  Schrijf je in voor de wachtlijst
+                  Plan een gratis kennismaking
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                 </a>
-                <a href="mailto:info@businessbaas.com?subject=AI.mind%20pilot" class="og1-btn og1-btn-outline og1-btn-lg">Stuur een e-mail</a>
+                <a href="https://www.ontwikkel.guru/contact" class="og1-btn og1-btn-outline og1-btn-lg">Schrijf je in voor de wachtlijst</a>
               </div>
-              <p class="og1m-aanmelden-note og1m-r og1m-r-d3">Gratis oriëntatie · Geen verplichtingen · Pilot exclusief voor eerste 5 bedrijven</p>
+              <p class="og1m-aanmelden-note og1m-r og1m-r-d3">Gratis kennismaking · Geen verplichtingen · Pilot exclusief voor eerste 5 bedrijven</p>
             </div>
           </div>
         </section>
 
-        <!-- ══ GRATIS ORIENTATIE ══ -->
-        <section class="og1-section og1m-orientatie">
-          <div class="og1-container">
-            <div class="og1m-orientatie-inner">
-              <div class="og1m-orientatie-text og1m-r">
-                <span class="og1-eyebrow">Gratis starten</span>
-                <h2 class="og1-display-md" style="color:var(--navy);margin-bottom:0.75rem">Oriëntatie is altijd gratis</h2>
-                <p>Joeri en Denise voeren samen een gratis kennismaking. We bespreken de aanleiding, het betrokken team en of het traject bij jullie past. Geen voorbereiding nodig, geen verplichtingen.</p>
-              </div>
-              <div class="og1m-orientatie-cta og1m-r og1m-r-d1">
-                <a href="https://www.ontwikkel.guru/contact" class="og1-btn og1-btn-primary og1-btn-lg">
-                  Plan een gratis kennismaking
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                </a>
-                <span class="og1m-orientatie-note">Aanmelden start 1 januari 2027</span>
-              </div>
-            </div>
-          </div>
-        </section>
 
       `;
 
