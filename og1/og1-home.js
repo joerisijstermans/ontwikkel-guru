@@ -636,11 +636,11 @@ og1-home button { cursor: pointer; font-family: inherit; border: none; backgroun
                     <span class="og1h-aimind-meta-lbl">Pilotprijs excl. btw</span>
                   </div>
                   <div>
-                    <span class="og1h-aimind-meta-num">5 <span>plaatsen</span></span>
+                    <span class="og1h-aimind-meta-num">5 plaatsen</span>
                     <span class="og1h-aimind-meta-lbl">Exclusief voor de pilot</span>
                   </div>
                   <div>
-                    <span class="og1h-aimind-meta-num">1 jan <span>'27</span></span>
+                    <span class="og1h-aimind-meta-num">1 jan '27</span>
                     <span class="og1h-aimind-meta-lbl">Aanmelden start</span>
                   </div>
                 </div>
