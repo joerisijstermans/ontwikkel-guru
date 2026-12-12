@@ -242,6 +242,7 @@ og1-contact button { cursor: pointer; font-family: inherit; border: none; backgr
                         <option value="avatar">AI Avatar &amp; Personalisatie</option>
                         <option value="campagnevideo">AI Campagnevideo</option>
                         <option value="strategie">AI Strategie &amp; Advies</option>
+                        <option value="aimind">AI.mind (pilot 2027)</option>
                         <option value="onzeker">Weet ik nog niet</option>
                       </select>
                     </div>

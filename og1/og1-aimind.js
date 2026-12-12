@@ -624,7 +624,7 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
               <div class="og1m-partner-card og1m-r og1m-r-d1">
                 <img class="og1m-partner-photo" src="https://cdn.jsdelivr.net/gh/joerisijstermans/ontwikkel-guru@55b64d022983ec4509354a16a973dd9c3bbda1ee/Joeri%20in%20grijs%20studioportret-1.png" alt="Joeri Sijstermans">
                 <div class="og1m-partner-co">
-                  <div class="og1m-partner-co-dot" style="background:var(--indigo)"></div>
+                  <div class="og1m-partner-co-dot" style="background:#4ade80"></div>
                   Ontwikkel Guru
                 </div>
                 <div class="og1m-partner-name">Joeri Sijstermans</div>
