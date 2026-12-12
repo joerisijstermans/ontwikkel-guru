@@ -264,7 +264,7 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
 .og1m-aanmelden-note { color: rgba(255,255,255,0.3); font-size: 0.82rem; }
 
 /* ════════════ PIJN ════════════ */
-.og1m-pijn { background: var(--warm-white); }
+.og1m-pijn { background: var(--sand-light); }
 .og1m-pijn-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.5rem; margin-bottom: 2.5rem; }
 .og1m-pijn-card { background: var(--white); border-radius: var(--radius-md); padding: 1.75rem 2rem; border: 1px solid rgba(0,0,0,0.06); }
 .og1m-pijn-icon { font-size: 1.75rem; margin-bottom: 0.75rem; }
@@ -424,14 +424,14 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
               <span class="og1-eyebrow">Voor wie</span>
               <h2 class="og1-display-md og1m-r" style="color:var(--navy)">Is AI.mind iets voor jou?</h2>
               <p class="og1m-r og1m-r-d1" style="color:var(--text-mid)">
-                De pilot richt zich op mkb-organisaties die klaar zijn om AI serieus in te zetten — zonder al te weten hoe.
+                De pilot richt zich op mkb-organisaties die klaar zijn om AI serieus in te zetten, ook als ze nog niet precies weten hoe.
               </p>
             </div>
             <div class="og1m-voor-wie-grid">
               <div class="og1m-vw-card og1m-r og1m-r-d1">
                 <div class="og1m-vw-icon">🏢</div>
                 <h3>MKB-organisatie</h3>
-                <p>Je bent een Nederlandse mkb-onderneming. Van 5 tot 200 medewerkers. Geen technische voorkennis nodig — wel de wil om te verbeteren.</p>
+                <p>Je bent een Nederlandse mkb-onderneming. Van 5 tot 200 medewerkers. Geen technische voorkennis nodig, wel de wil om te verbeteren.</p>
               </div>
               <div class="og1m-vw-card og1m-r og1m-r-d2">
                 <div class="og1m-vw-icon">🔄</div>
@@ -565,8 +565,8 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
           <div class="og1-container">
             <div class="og1-section-header">
               <span class="og1-eyebrow" style="color:var(--sand)">Wat levert het op</span>
-              <h2 class="og1-display-md og1m-r">Na afloop weet je het zeker</h2>
-              <p class="og1m-r og1m-r-d1">Geen buikgevoel, geen aannames. AI.mind sluit af met meetbare uitkomsten op drie vlakken.</p>
+              <h2 class="og1-display-md og1m-r" style="color:var(--white)">Na afloop weet je het zeker</h2>
+              <p class="og1m-r og1m-r-d1" style="color:rgba(255,255,255,0.6)">Geen buikgevoel, geen aannames. AI.mind sluit af met meetbare uitkomsten op drie vlakken.</p>
             </div>
             <div class="og1m-opbrengst-grid">
               <div class="og1m-opbrengst-card og1m-r og1m-r-d1">
@@ -621,7 +621,7 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
 
               <div class="og1m-prijs-breakdown og1m-r og1m-r-d1">
                 <h3>Hoe is de prijs opgebouwd?</h3>
-                <p>Alle drie fasen zitten in de pilotprijs. Bouwen en implementeren wordt apart begroot — zodat je weet wat je betaalt en waarvoor.</p>
+                <p>Alle drie fasen zitten in de pilotprijs. Bouwen en implementeren wordt apart begroot, zodat je precies weet wat je betaalt en waarvoor.</p>
                 <div class="og1m-prijs-row">
                   <span class="og1m-prijs-row-label">Fase 1: Scan, nulmeting en advies</span>
                   <span class="og1m-prijs-row-price">€ 3.000</span>
