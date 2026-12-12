@@ -233,6 +233,7 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
 .og1m-partner-link { display: inline-flex; align-items: center; gap: 6px; color: var(--indigo-light); font-size: 0.85rem; font-weight: 600; margin-top: 1.5rem; transition: var(--transition); }
 .og1m-partner-link:hover { color: var(--white); }
 .og1m-partner-link svg { width: 14px; height: 14px; }
+.og1m-partner-photo { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; object-position: center top; margin-bottom: 1.5rem; border: 2px solid rgba(255,255,255,0.15); display: block; }
 
 /* ════════════ AANMELDEN ════════════ */
 .og1m-aanmelden { background: var(--navy); position: relative; overflow: hidden; }
@@ -597,6 +598,7 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
             <div class="og1m-partners-grid">
 
               <div class="og1m-partner-card og1m-r">
+                <img class="og1m-partner-photo" src="https://cdn.jsdelivr.net/gh/joerisijstermans/ontwikkel-guru@55b64d022983ec4509354a16a973dd9c3bbda1ee/Denise%20in%20zacht%20monochroom%20studioportret-2.png" alt="Denise Meuleman">
                 <div class="og1m-partner-co">
                   <div class="og1m-partner-co-dot" style="background:#4ade80"></div>
                   Mind Your Step
@@ -620,6 +622,7 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
               </div>
 
               <div class="og1m-partner-card og1m-r og1m-r-d1">
+                <img class="og1m-partner-photo" src="https://cdn.jsdelivr.net/gh/joerisijstermans/ontwikkel-guru@55b64d022983ec4509354a16a973dd9c3bbda1ee/Joeri%20in%20grijs%20studioportret-1.png" alt="Joeri Sijstermans">
                 <div class="og1m-partner-co">
                   <div class="og1m-partner-co-dot" style="background:var(--indigo)"></div>
                   Ontwikkel Guru
