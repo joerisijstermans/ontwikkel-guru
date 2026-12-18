@@ -351,10 +351,10 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
                 <span class="og1m-brand-name">AI.mind</span>
               </div>
 
-              <p class="og1m-hero-tagline og1m-r og1m-r-d2">AI die technisch werkt én door je team wordt omarmd</p>
+              <p class="og1m-hero-tagline og1m-r og1m-r-d2">Slimmer werken met AI, met oog voor mens en organisatie</p>
               <p class="og1m-hero-lead og1m-r og1m-r-d2">
-                Veel AI-trajecten mislukken niet door de technologie, maar doordat teams het niet omarmen.
-                AI.mind combineert technische implementatie met veranderbegeleiding: één werkproces, gemeten van begin tot eind, zodat je weet wat het oplevert én dat het beklijft.
+                AI verandert niet alleen werkprocessen, maar ook rollen, verantwoordelijkheden en de manier waarop mensen samenwerken.
+                AI.mind combineert technische implementatie met menselijke en organisatorische begeleiding: één werkproces, met aandacht voor efficiëntie, eigenaarschap en het welzijn van medewerkers.
               </p>
 
               <div class="og1m-urgency og1m-r og1m-r-d3">
@@ -410,7 +410,7 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
               </div>
               <div class="og1m-pijn-card og1m-r og1m-r-d3">
                 <div class="og1m-pijn-icon">🤝</div>
-                <p>Je team staat sceptisch tegenover AI, of voelt zich er nog niet klaar voor. De techniek is er, maar de mensen zijn het struikelblok.</p>
+                <p>Je wilt AI inzetten en vraagt je af wat dit betekent voor je medewerkers. Hoe ga je om met onzekerheid en ethische vragen? Hoe zorg je dat eigenaarschap en samenwerking behouden blijven?</p>
               </div>
             </div>
             <p class="og1m-pijn-cta og1m-r">AI.mind is ontworpen voor precies deze situatie.</p>
@@ -654,7 +654,7 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
             <div class="og1m-partners-header">
               <span class="og1-eyebrow" style="color:var(--sand)">De samenwerking</span>
               <h2 class="og1-display-md og1m-r">Twee experts, één traject</h2>
-              <p class="og1m-r og1m-r-d1">Denise brengt de mens, Joeri de technologie. Samen bewaken ze de samenhang van het traject.</p>
+              <p class="og1m-r og1m-r-d1">Denise brengt de menselijke en organisatorische kant, Joeri de technologie. Samen bewaken ze de samenhang van het traject.</p>
             </div>
             <div class="og1m-partners-grid">
 
@@ -665,14 +665,14 @@ og1-aimind button { cursor: pointer; font-family: inherit; border: none; backgro
                   Mind Your Step
                 </div>
                 <div class="og1m-partner-name">Denise Meuleman</div>
-                <div class="og1m-partner-role">Mens, adoptie &amp; organisatie</div>
+                <div class="og1m-partner-role">Mens, organisatie &amp; verandering</div>
                 <p class="og1m-partner-desc">
-                  Denise begeleidt teams bij veranderprocessen. Ze onderzoekt via een teamscan wat medewerkers nodig hebben om AI écht te omarmen.
-                  In AI.mind heeft ze de menselijke regie: werkbeleving, adoptie en organisatiepatronen.
+                  Denise begeleidt organisaties bij complexe veranderprocessen. Ze onderzoekt hoe AI-inzet de rollen, samenwerking, autonomie en het welzijn van medewerkers raakt.
+                  In AI.mind heeft ze de menselijke en organisatorische regie: van teamscan tot eigenaarschap en ethische vragen.
                 </p>
                 <div class="og1m-partner-tags">
                   <span class="og1m-partner-tag">Teamscan</span>
-                  <span class="og1m-partner-tag">Adoptie</span>
+                  <span class="og1m-partner-tag">Eigenaarschap</span>
                   <span class="og1m-partner-tag">Verandertrajecten</span>
                   <span class="og1m-partner-tag">Werkbeleving</span>
                 </div>
